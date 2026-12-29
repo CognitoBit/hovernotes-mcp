@@ -165,7 +165,7 @@ Pins can't go inside a web component or another website's frame. Pin to the part
 
 This is the usual case in claude.ai and ChatGPT. **You can't pin to an exact spot there.** Say so, and don't make up a spot. Offer one of these:
 
-- `write_note {page_address}`, with the exact words it is about in the text. The HoverNotes extension lists the note on that page, and there the person can choose its spot.
+- `write_note {page_address}`, with the exact words it is about in the text. The Chrome extension, Pagling by HoverNotes, lists the note on that page, and there the person can choose its spot.
 - Do the pinning later from an app with a browser, such as Claude Code with Playwright.
 
 ## Making a guide
