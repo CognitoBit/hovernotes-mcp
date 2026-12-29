@@ -126,6 +126,12 @@ To save the person's own copy of someone else's published page (its top bar says
 
 Read the item first as a stranger would, the same as for a guest link. If publishing is turned off for the team, or a page was taken down, tell the person. Don't share it another way.
 
+## Many notes, pictures, videos and sounds
+
+- **Several new notes:** give `write_note` up to 20 at once in `notes`, each with its `collection`, `values` and `tags`. If one has a mistake, nothing is made and the answer says which.
+- **Pictures, videos and sounds:** `upload` gives an address for one file. Send it with curl, then put the line it answers with into the text, with your own caption. The address needs no sign-in, so don't show it to anyone.
+- A new note in a published collection is public at once. Ask first.
+
 ## Creating things safely
 
 Some tools take a `request_id`. Give each new thing its own, and use the same one if you try again after a lost answer. Then you don't make it twice. If a call failed and you don't know what was saved, `read` or `search` before you repeat it.
