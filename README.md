@@ -6,7 +6,7 @@
 
 **Let your agent read and write your notes, make guides and draw canvases.**
 
-[Website](https://hovernotes.app) · [Install](#install) · [Your data](#your-data) · [The skill](plugins/hovernotes/skills/hovernotes/SKILL.md)
+[Website](https://hovernotes.app) · [Install](#install) · [Your data](#your-data) · [The skill](plugins/hovernotes/skills/hovernotes/SKILL.md) · [Glama](https://glama.ai/mcp/connectors/app.hovernotes/hovernotes)
 
 </div>
 
